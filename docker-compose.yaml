@@ -61,7 +61,8 @@ services:
     volumes:
     - /:/data/db
   redis:
-    image: redis:7.0
+    build: ./redis
+    image: srinivasbalam/redis:1.0.0
     container_name: redis
     volumes:
     - redis:/data
